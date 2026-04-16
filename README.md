@@ -1,2 +1,24 @@
-# Netflix-homepage-clone
-My first publicly shared front-end project: a responsive Netflix clone built with HTML and CSS. Features hero section, media showcase, FAQ, footer, custom styling, and mobile-friendly layout. Created to showcase UI design, responsive development, and clean code structure.
+# Netflix Clone
+
+A responsive frontend clone inspired by Netflix, built for learning and practice.
+
+## Features
+- Responsive landing page
+- Hero section
+- Navigation bar
+- FAQ section
+- Clean UI design
+
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
+
+## Purpose
+This project was created to improve frontend development skills and understand modern website layouts.
+
+## Live Demo
+(Add GitHub Pages link here)
+
+## Author
+Asim Awasthi
